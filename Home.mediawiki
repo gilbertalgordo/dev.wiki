@@ -1,11 +1,7 @@
 Welcome to the gilbertalgordo wiki!
 
 
-[Form](https://1drv.ms/w/s!Anc7QKzRz8_uj3ApBuelCtQbfHaF)
-
-
-
-      <!-- Google tag (gtag.js) -->
+[![Codespaces Prebuilds](https://github.com/gilbertalgordo/dev/actions/workflows/codespaces/create_codespaces_prebuilds/badge.svg)](https://github.com/gilbertalgordo/dev/actions/workflows/codespaces/create_codespaces_prebuilds)
         
 
 
