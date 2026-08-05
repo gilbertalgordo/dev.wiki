@@ -1,1 +1,0 @@
-https://foundation.wikimedia.org/wiki/User:Gilbert_Algordo
